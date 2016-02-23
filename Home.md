@@ -15,7 +15,7 @@ You need Java 1.5+ to run the program. Follow the following steps:
 This will display a file selector where you can select the STRbase xml file, or  
     `java -jar strbasexml2csv.jar <insert the xml filename here>`  
 this will use the supplied filename and not bother you with a file selection dialog.  
-The region-specific CSV files will be written alongside the XML file (so be sure you have adequate permissions to write to this location.
+The region-specific CSV files will be written alongside the XML file (so be sure you have adequate permissions to write to this location)
 
 ##What do I need to build it?
 You need JDK 1.5+ and Maven.
