@@ -11,7 +11,7 @@ You need Java 1.5+ to run the program. Follow the following steps:
 2. Download the strbasexml2csv jar from the github repo.  
 3. Download the STRbase frequencies xml (http://strbase.org/frequencies/download)  
 4. Start the tool by doubleclicking the jar, or using the following command line  
-    `java -jar strbasecsv2xml.jar`  
+    `java -jar strbasexml2csv.jar`  
 This will display a file selector where you can select the STRbase xml file, or  
     `java -jar strbasexml2csv.jar <insert the xml filename here>`  
 this will use the supplied filename and not bother you with a file selection dialog.  
